@@ -1,4 +1,5 @@
-﻿using System;
+﻿/*
+using System;
 
 class Persona
 {
@@ -28,26 +29,7 @@ class Program
         alumno.Saludar();
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+*/
 
 
 
@@ -116,3 +98,39 @@ class Program
     }
 }
 */
+
+
+
+
+using System;
+
+class Libro
+{
+    public string? Titulo;
+    public string? Autor;
+    public int AnioPublicacion;
+
+    public void MostrarInfo()
+    {
+        Console.WriteLine($"Título: {Titulo}, Autor: {Autor}, Año de Publicación: {AnioPublicacion}");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Libro libro1 = new Libro();
+        libro1.Titulo = "Cien Años de Soledad";
+        libro1.Autor = "Gabriel García Márquez";
+        libro1.AnioPublicacion = 1967;
+
+        Libro libro2 = new Libro();
+        libro2.Titulo = "1984";
+        libro2.Autor = "George Orwell";
+        libro2.AnioPublicacion = 1949;
+
+        libro1.MostrarInfo();
+        libro2.MostrarInfo();
+    }
+}
