@@ -1,0 +1,118 @@
+﻿using System;
+
+class Persona
+{
+    public string Nombre;
+    public int Edad;
+    public float Altura;
+    public string Sexo;
+    public float Peso;
+
+    public void Saludar()
+    {
+      //  Console.WriteLine("Hola, soy " + Nombre + " tengo, " + Edad + " mido, " + Altura + " soy de sexo, " + Sexo + " y peso " + Peso+" libras.");
+        Console.WriteLine($"Hola, soy {Nombre} tengo {Edad} años, mido {Altura}mts., soy de sexo {Sexo} y peso {Peso} libras");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Persona alumno = new Persona();
+        alumno.Nombre = "Luis Pedro";
+        alumno.Edad = 25;
+        alumno.Altura = 1.70F;
+        alumno.Sexo = "Masculino";
+        alumno.Peso = 1.65F;
+        alumno.Saludar();
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+using System;
+
+class Persona
+{
+    public string Nombre { get; set; }
+    public int Edad { get; set; }
+
+    public void Saludar()
+    {
+        Console.WriteLine($"Hola, soy {Nombre} y tengo {Edad} años.");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Persona alumno = new Persona();
+        alumno.Nombre = "Juan Diego";
+        alumno.Edad = 25;
+        alumno.Saludar();
+    }
+}
+*/
+
+
+/*
+using System;
+
+class Vehiculo
+{
+    public string Marca;
+    public int Año;
+    public string Modelo;
+
+    public void MostrarDatos()
+    {
+        Console.WriteLine("Marca: " + Marca + ", Año: " + Año + ", Modelo: " + Modelo);
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Vehiculo carro1 = new Vehiculo();
+        carro1.Marca = "Toyota";
+        carro1.Año = 2020;
+        carro1.Modelo = "Hilux";
+
+        Vehiculo carro2 = new Vehiculo();
+        carro2.Marca = "Honda";
+        carro2.Año = 2022;
+        carro2.Modelo = "CRV";
+
+        carro1.MostrarDatos();
+        carro2.MostrarDatos();
+    }
+}
+*/
