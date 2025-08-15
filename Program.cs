@@ -101,7 +101,7 @@ class Program
 
 
 
-
+/*
 using System;
 
 class Libro
@@ -133,4 +133,49 @@ class Program
         libro1.MostrarInfo();
         libro2.MostrarInfo();
     }
+}
+*/
+
+
+using System;
+
+class Libro
+{
+    public string? Titulo { get; set; }
+    public string? Autor { get; set; }
+    public int AnioPublicacion { get; set; }
+
+    public void MostrarInfo()
+    {
+        Console.WriteLine(">>>>>>>>>>>INFORMACIÓN DEL LIBRO<<<<<<<<<<");
+        Console.WriteLine($"Título:  {Titulo}\nAutor: {Autor} \nAño de Publicación: {AnioPublicacion}");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        string opcion;
+        do
+        {
+            Console.WriteLine("DATOS DE UN LIBRO");
+            Libro libro1 = new Libro();
+            Console.WriteLine("Ingrese el título del libro:");
+            libro1.Titulo = Console.ReadLine();
+            Console.WriteLine("Ingrese el autor del libro:");
+            libro1.Autor = Console.ReadLine();
+            Console.WriteLine("Ingrese el año de publicación del libro:");
+            libro1.AnioPublicacion = int.Parse(Console.ReadLine() ?? "0");
+            libro1.MostrarInfo();
+
+            Console.WriteLine("¿Desea ingresar otro libro? (S/N)");
+            opcion = Console.ReadLine()?.ToUpper() ?? "N";
+
+        } while (opcion == "S");
+
+        Console.WriteLine("Gracias por usar el programa.");
+    }
+     
+    
 }
