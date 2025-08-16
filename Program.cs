@@ -136,7 +136,7 @@ class Program
 }
 */
 
-
+/*
 using System;
 
 class Libro
@@ -178,4 +178,34 @@ class Program
     }
      
     
+}
+*/
+
+
+using System;
+
+class Producto
+{
+    public string? Descripcion { get; set; }
+    public double Precio { get; set; }
+    public int Cantidad { get; set; }
+
+    public double CalcularValorTotal()
+    {
+        return Precio * Cantidad;
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Producto producto = new Producto();
+        producto.Descripcion = "Laptop";
+        producto.Precio = 10500.00;
+        producto.Cantidad = 2;
+
+        double valorTotal = producto.CalcularValorTotal();
+        Console.WriteLine($"El valor total de {producto.Cantidad} {producto.Descripcion}(s) es: Q.{valorTotal}");
+    }
 }
